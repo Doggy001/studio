@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "video-thumb-1",
+      "description": "Abstract colorful geometric shapes",
+      "imageUrl": "https://picsum.photos/seed/101/600/400",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "video-thumb-2",
+      "description": "Futuristic city skyline at night",
+      "imageUrl": "https://picsum.photos/seed/102/600/400",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "video-thumb-3",
+      "description": "Serene nature landscape with mountains and a lake",
+      "imageUrl": "https://picsum.photos/seed/103/600/400",
+      "imageHint": "nature landscape"
+    },
+    {
+      "id": "video-thumb-4",
+      "description": "Close-up of a computer motherboard with glowing circuits",
+      "imageUrl": "https://picsum.photos/seed/104/600/400",
+      "imageHint": "computer circuit"
+    },
+    {
+      "id": "video-thumb-5",
+      "description": "Person coding on a laptop in a dark room",
+      "imageUrl": "https://picsum.photos/seed/105/600/400",
+      "imageHint": "person coding"
+    },
+    {
+      "id": "video-thumb-6",
+      "description": "Dynamic shot of a sports car on a race track",
+      "imageUrl": "https://picsum.photos/seed/106/600/400",
+      "imageHint": "sports car"
+    },
+    {
+      "id": "video-player-placeholder",
+      "description": "Placeholder for video player",
+      "imageUrl": "https://picsum.photos/seed/107/1280/720",
+      "imageHint": "dark background"
+    }
+  ]
 }
